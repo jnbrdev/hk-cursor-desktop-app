@@ -1,0 +1,14 @@
+# Built files
+*.exe
+cursors/
+src/app.ico
+src/cursors.zip
+__pycache__/
+
+# Personal settings
+settings.txt
+
+# Artwork: not ours to redistribute (see README)
+/*.webp
+/*.png
+docs/tutorial.png
